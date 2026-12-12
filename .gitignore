@@ -1,9 +1,57 @@
+# Private configuration and credentials
 .env
 .env.*
 !.env.example
+*.local.env
+secrets/
+.secrets/
+credentials.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Launcher state, logs and local diagnostics
+.run/
+*.log
+*.pid
+*.heapsnapshot
+report.*.json
+
+# Adventure saves, SQLite sidecars and database backups
+*.sqlite
+*.sqlite-*
+*.sqlite.*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.sql.gz
+backups/
+
+# Local synthesis, microphone input and transcripts
+recordings/
+captures/
+transcripts/
+*.wav
+*.pcm
+*.raw
+# Bundled synthetic fallback audio is required on a fresh checkout.
+/preview/index.tmp
+!/preview/*.wav
+
+# Dependencies and build/test output
 node_modules/
 dist/
 coverage/
-*.sqlite
-*.sqlite-shm
-*.sqlite-wal
+.cache/
+*.tsbuildinfo
+
+# Local editor, OS and temporary files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*~

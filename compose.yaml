@@ -1,0 +1,27 @@
+x-worker: &worker
+  environment:
+    GATEWAY_DEV_TOKEN: ${DUNGEON_SPEECH:?Run node setup.ts}
+  cpus: 2
+  mem_limit: 3g
+  pids_limit: 128
+  read_only: true
+  tmpfs: ['/tmp:size=64m,mode=1777']
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  init: true
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=2)"]
+    interval: 5s
+    timeout: 3s
+    retries: 24
+services:
+  stt:
+    <<: *worker
+    image: vr-tutor-stt:local-v1
+    pull_policy: never
+    ports: ['127.0.0.1:9201:8080']
+  tts:
+    <<: *worker
+    image: vr-tutor-tts:local-v1
+    pull_policy: never
+    ports: ['127.0.0.1:9202:8080']

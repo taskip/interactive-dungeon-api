@@ -1,0 +1,22 @@
+{
+  "name": "interactive-dungeon-api",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.ts",
+    "test": "tsc --noEmit && node --test --test-isolation=none world.test.ts",
+    "render": "node --env-file=.env render.ts",
+    "start:voice": "node setup.ts && docker compose up -d --wait && npm run render && docker compose stop tts && npm start"
+  },
+  "dependencies": {
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/ws": "8.18.2",
+    "@types/node": "24.19.2",
+    "typescript": "5.9.3"
+  }
+}

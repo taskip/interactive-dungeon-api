@@ -1,0 +1,434 @@
+{
+  "hall": {
+    "rooms": [],
+    "edges": [],
+    "entities": {
+      "Archivist": [
+        0
+      ]
+    }
+  },
+  "abbey": {
+    "rooms": [
+      "Room01_Gatehouse",
+      "Room02_Watch",
+      "Room03_Refectory",
+      "Room04_Cloister",
+      "Room05_Scriptorium",
+      "Room06_Reliquary",
+      "Room07_Cells",
+      "Room08_Choir",
+      "Room09_Sanctum",
+      "Room10_Vault"
+    ],
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "entities": {
+      "Passage_01_02.cache": [
+        1,
+        2
+      ],
+      "Passage_02_03.trap": [
+        2,
+        3
+      ],
+      "Passage_03_04.cache": [
+        3,
+        4
+      ],
+      "Passage_05_06.trap": [
+        5,
+        6
+      ],
+      "Passage_07_08.cache": [
+        7,
+        8
+      ],
+      "Passage_08_09.trap": [
+        8,
+        9
+      ],
+      "Passage_03_08.trap": [
+        3,
+        8
+      ],
+      "Door_01_02": [
+        1,
+        2
+      ],
+      "Watchman": [
+        2
+      ],
+      "Door_03_04": [
+        3,
+        4
+      ],
+      "Room03_Refectory.cache": [
+        3
+      ],
+      "Ledger": [
+        5
+      ],
+      "Door_06_07": [
+        6,
+        7
+      ],
+      "Room06_Reliquary.cache": [
+        6
+      ],
+      "Iven": [
+        7
+      ],
+      "Door_09_10": [
+        9,
+        10
+      ],
+      "Room09_Sanctum.cache": [
+        9
+      ],
+      "Heart": [
+        10
+      ],
+      "take": [
+        10
+      ],
+      "seal": [
+        10
+      ]
+    }
+  },
+  "relay": {
+    "rooms": [
+      "Room01_Airlock",
+      "Room02_Security",
+      "Room03_Mess",
+      "Room04_Junction",
+      "Room05_Archives",
+      "Room06_Coolant",
+      "Room07_Quarantine",
+      "Room08_Array",
+      "Room09_Reactor",
+      "Room10_Vault"
+    ],
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "entities": {
+      "Passage_01_02.cache": [
+        1,
+        2
+      ],
+      "Passage_02_03.trap": [
+        2,
+        3
+      ],
+      "Passage_03_04.cache": [
+        3,
+        4
+      ],
+      "Passage_05_06.trap": [
+        5,
+        6
+      ],
+      "Passage_07_08.cache": [
+        7,
+        8
+      ],
+      "Passage_08_09.trap": [
+        8,
+        9
+      ],
+      "Passage_03_08.trap": [
+        3,
+        8
+      ],
+      "Door_01_02": [
+        1,
+        2
+      ],
+      "Watchman": [
+        2
+      ],
+      "Door_03_04": [
+        3,
+        4
+      ],
+      "Room03_Mess.cache": [
+        3
+      ],
+      "Ledger": [
+        5
+      ],
+      "Door_06_07": [
+        6,
+        7
+      ],
+      "Room06_Coolant.cache": [
+        6
+      ],
+      "Iven": [
+        7
+      ],
+      "Door_09_10": [
+        9,
+        10
+      ],
+      "Room09_Reactor.cache": [
+        9
+      ],
+      "Heart": [
+        10
+      ],
+      "take": [
+        10
+      ],
+      "seal": [
+        10
+      ]
+    }
+  },
+  "ash": {
+    "rooms": [
+      "Room01_Intake",
+      "Room02_Barricade",
+      "Room03_Canteen",
+      "Room04_Yard",
+      "Room05_Records",
+      "Room06_Pumps",
+      "Room07_Infirmary",
+      "Room08_Silo",
+      "Room09_Filter",
+      "Room10_Vault"
+    ],
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "entities": {
+      "Passage_01_02.cache": [
+        1,
+        2
+      ],
+      "Passage_02_03.trap": [
+        2,
+        3
+      ],
+      "Passage_03_04.cache": [
+        3,
+        4
+      ],
+      "Passage_05_06.trap": [
+        5,
+        6
+      ],
+      "Passage_07_08.cache": [
+        7,
+        8
+      ],
+      "Passage_08_09.trap": [
+        8,
+        9
+      ],
+      "Passage_03_08.trap": [
+        3,
+        8
+      ],
+      "Door_01_02": [
+        1,
+        2
+      ],
+      "Watchman": [
+        2
+      ],
+      "Door_03_04": [
+        3,
+        4
+      ],
+      "Room03_Canteen.cache": [
+        3
+      ],
+      "Ledger": [
+        5
+      ],
+      "Door_06_07": [
+        6,
+        7
+      ],
+      "Room06_Pumps.cache": [
+        6
+      ],
+      "Iven": [
+        7
+      ],
+      "Door_09_10": [
+        9,
+        10
+      ],
+      "Room09_Filter.cache": [
+        9
+      ],
+      "Heart": [
+        10
+      ],
+      "take": [
+        10
+      ],
+      "seal": [
+        10
+      ]
+    }
+  }
+}
